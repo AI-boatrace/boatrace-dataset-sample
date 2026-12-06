@@ -1,0 +1,5 @@
+pandas
+lightgbm
+matplotlib
+scikit-learn
+jupyter
