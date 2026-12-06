@@ -8,6 +8,12 @@
 - 金額の単位: 円（`votes` 系のみ票数。1票＝100円）
 - 場コード: 01桐生 02戸田 03江戸川 04平和島 05多摩川 06浜名湖 07蒲郡 08常滑 09津 10三国 11びわこ 12住之江 13尼崎 14鳴門 15丸亀 16児島 17宮島 18徳山 19下関 20若松 21芦屋 22福岡 23唐津 24大村
 
+## サンプルデータのダウンロード（ZIP）
+
+clone せずにデータだけ欲しい場合は、Releases から ZIP をダウンロードできます（全19テーブルの CSV と仕様書 README_SAMPLE.md が入っています）。
+
+- [boatrace_sample_20260921_20260927.zip をダウンロード](https://github.com/AI-boatrace/boatrace-dataset-sample/releases/download/v1.0.0/boatrace_sample_20260921_20260927.zip)（約7.5MB、展開後 data/ フォルダに19テーブル）
+
 ## 動かし方
 
 ```bash
